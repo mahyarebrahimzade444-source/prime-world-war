@@ -4,8 +4,8 @@ import time
 import urllib.request
 import urllib.error
 
-TOKEN = "توکن_جدید_را_اینجا_نویس"
-
+import os
+TOKEN = os.environ.get("BOT_TOKEN")
 API = "https://botapi.rubika.ir/v3/" + TOKEN + "/"
 
 def request(method, data):
